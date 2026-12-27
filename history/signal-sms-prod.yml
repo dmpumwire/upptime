@@ -1,7 +1,7 @@
 url: https://portal.signalsms.net
-status: up
+status: degraded
 code: 200
-responseTime: 1908
-lastUpdated: 2026-12-27T02:03:15.100Z
+responseTime: 5524
+lastUpdated: 2026-12-27T14:53:00.691Z
 startTime: 2026-11-06T09:50:45.096Z
 generator: Upptime <https://github.com/upptime/upptime>
