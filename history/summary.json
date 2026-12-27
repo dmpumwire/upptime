@@ -22,19 +22,19 @@
     "url": "https://portal.signalsms.net",
     "icon": "https://icons.duckduckgo.com/ip3/portal.signalsms.net.ico",
     "slug": "signal-sms-prod",
-    "status": "degraded",
-    "uptime": "100.00%",
-    "uptimeDay": "99.99%",
-    "uptimeWeek": "100.00%",
-    "uptimeMonth": "100.00%",
-    "uptimeYear": "100.00%",
-    "time": 595,
-    "timeDay": 3716,
-    "timeWeek": 1431,
-    "timeMonth": 721,
-    "timeYear": 595,
+    "status": "up",
+    "uptime": "99.65%",
+    "uptimeDay": "81.87%",
+    "uptimeWeek": "97.41%",
+    "uptimeMonth": "99.40%",
+    "uptimeYear": "99.65%",
+    "time": 601,
+    "timeDay": 2783,
+    "timeWeek": 1374,
+    "timeMonth": 727,
+    "timeYear": 601,
     "dailyMinutesDown": {
-      "2026-12-27": 0
+      "2026-12-27": 261
     }
   },
   {
