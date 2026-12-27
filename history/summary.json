@@ -13,7 +13,7 @@
     "time": 518,
     "timeDay": 484,
     "timeWeek": 597,
-    "timeMonth": 538,
+    "timeMonth": 544,
     "timeYear": 518,
     "dailyMinutesDown": {}
   },
@@ -22,18 +22,20 @@
     "url": "https://portal.signalsms.net",
     "icon": "https://icons.duckduckgo.com/ip3/portal.signalsms.net.ico",
     "slug": "signal-sms-prod",
-    "status": "up",
+    "status": "degraded",
     "uptime": "100.00%",
-    "uptimeDay": "100.00%",
+    "uptimeDay": "99.99%",
     "uptimeWeek": "100.00%",
     "uptimeMonth": "100.00%",
     "uptimeYear": "100.00%",
-    "time": 515,
-    "timeDay": 1908,
-    "timeWeek": 846,
-    "timeMonth": 556,
-    "timeYear": 515,
-    "dailyMinutesDown": {}
+    "time": 595,
+    "timeDay": 3716,
+    "timeWeek": 1431,
+    "timeMonth": 721,
+    "timeYear": 595,
+    "dailyMinutesDown": {
+      "2026-12-27": 0
+    }
   },
   {
     "name": "OMS Production",
@@ -49,7 +51,7 @@
     "time": 319,
     "timeDay": 2268,
     "timeWeek": 634,
-    "timeMonth": 351,
+    "timeMonth": 350,
     "timeYear": 319,
     "dailyMinutesDown": {}
   }
