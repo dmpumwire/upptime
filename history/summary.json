@@ -10,11 +10,11 @@
     "uptimeWeek": "100.00%",
     "uptimeMonth": "100.00%",
     "uptimeYear": "100.00%",
-    "time": 522,
-    "timeDay": 389,
-    "timeWeek": 612,
-    "timeMonth": 565,
-    "timeYear": 522,
+    "time": 519,
+    "timeDay": 325,
+    "timeWeek": 583,
+    "timeMonth": 557,
+    "timeYear": 519,
     "dailyMinutesDown": {}
   },
   {
@@ -23,16 +23,16 @@
     "icon": "https://icons.duckduckgo.com/ip3/portal.signalsms.net.ico",
     "slug": "signal-sms-prod",
     "status": "up",
-    "uptime": "99.66%",
+    "uptime": "99.67%",
     "uptimeDay": "100.00%",
     "uptimeWeek": "97.41%",
     "uptimeMonth": "99.40%",
-    "uptimeYear": "99.66%",
-    "time": 593,
-    "timeDay": 444,
-    "timeWeek": 1252,
-    "timeMonth": 724,
-    "timeYear": 593,
+    "uptimeYear": "99.67%",
+    "time": 590,
+    "timeDay": 366,
+    "timeWeek": 1239,
+    "timeMonth": 713,
+    "timeYear": 590,
     "dailyMinutesDown": {
       "2026-12-27": 261
     }
@@ -48,11 +48,11 @@
     "uptimeWeek": "100.00%",
     "uptimeMonth": "100.00%",
     "uptimeYear": "100.00%",
-    "time": 314,
+    "time": 312,
     "timeDay": 188,
-    "timeWeek": 539,
-    "timeMonth": 355,
-    "timeYear": 314,
+    "timeWeek": 534,
+    "timeMonth": 349,
+    "timeYear": 312,
     "dailyMinutesDown": {}
   }
 ]
